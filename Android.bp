@@ -5,7 +5,7 @@
 soong_namespace {
     imports: [
         "device/motorola/msm8953-common",
-        "device/motorola/sanders",
+        "device/motorola/potter",
         "vendor/motorola/msm8953-common",
         "hardware/motorola",
         "hardware/qcom-caf/msm8953",
@@ -43,6 +43,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "lib_mot_app6_metadata",
     owner: "motorola",
@@ -69,6 +70,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "lib_mot_led_calibration",
     owner: "motorola",
@@ -94,6 +96,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "lib_motsensorlistener",
     owner: "motorola",
@@ -126,8 +129,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libactuator_mot_ak7371_bear",
+    name: "libactuator_mot_ak7371",
     owner: "motorola",
     strip: {
         none: true,
@@ -135,7 +139,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libactuator_mot_ak7371_bear.so",
+                "proprietary/vendor/lib/libactuator_mot_ak7371.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -151,31 +155,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
-cc_prebuilt_library_shared {
-    name: "libactuator_mot_ak7371_mono",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libactuator_mot_ak7371_mono.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
+
 cc_prebuilt_library_shared {
     name: "libchromaflash",
     owner: "motorola",
@@ -201,8 +181,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_common",
+    name: "libchromatix_mot_imx362_1080p_preview_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -210,7 +191,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_common.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_1080p_preview_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -226,8 +207,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_cpp_hfr_120",
+    name: "libchromatix_mot_imx362_1080p_video_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -235,7 +217,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_cpp_hfr_120.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_1080p_video_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -251,8 +233,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_cpp_hfr_60",
+    name: "libchromatix_mot_imx362_4k_ihdr_video_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -260,7 +243,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_cpp_hfr_60.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_4k_ihdr_video_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -276,8 +259,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_cpp_liveshot",
+    name: "libchromatix_mot_imx362_4k_preview_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -285,7 +269,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_cpp_liveshot.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_4k_preview_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -301,8 +285,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_cpp_preview",
+    name: "libchromatix_mot_imx362_4k_video_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -310,7 +295,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_cpp_preview.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_4k_video_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -326,8 +311,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_cpp_snapshot",
+    name: "libchromatix_mot_imx362_common",
     owner: "motorola",
     strip: {
         none: true,
@@ -335,7 +321,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_cpp_snapshot.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_common.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -351,8 +337,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_cpp_snapshot_custom",
+    name: "libchromatix_mot_imx362_cpp_hfr_120",
     owner: "motorola",
     strip: {
         none: true,
@@ -360,7 +347,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_cpp_snapshot_custom.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_cpp_hfr_120.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -376,8 +363,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_cpp_snapshot_downscale",
+    name: "libchromatix_mot_imx362_cpp_hfr_240",
     owner: "motorola",
     strip: {
         none: true,
@@ -385,7 +373,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_cpp_snapshot_downscale.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_cpp_hfr_240.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -401,8 +389,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_cpp_video",
+    name: "libchromatix_mot_imx362_cpp_hfr_60",
     owner: "motorola",
     strip: {
         none: true,
@@ -410,7 +399,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_cpp_video.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_cpp_hfr_60.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -426,8 +415,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_default_preview_3a",
+    name: "libchromatix_mot_imx362_cpp_liveshot",
     owner: "motorola",
     strip: {
         none: true,
@@ -435,7 +425,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_default_preview_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_cpp_liveshot.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -451,8 +441,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_default_video_3a",
+    name: "libchromatix_mot_imx362_cpp_preview",
     owner: "motorola",
     strip: {
         none: true,
@@ -460,7 +451,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_default_video_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_cpp_preview.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -476,8 +467,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_hfr_120",
+    name: "libchromatix_mot_imx362_cpp_snapshot",
     owner: "motorola",
     strip: {
         none: true,
@@ -485,7 +477,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_hfr_120.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_cpp_snapshot.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -501,8 +493,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_hfr_120_3a",
+    name: "libchromatix_mot_imx362_cpp_video",
     owner: "motorola",
     strip: {
         none: true,
@@ -510,7 +503,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_hfr_120_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_cpp_video.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -526,8 +519,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_hfr_60",
+    name: "libchromatix_mot_imx362_cpp_video_4k",
     owner: "motorola",
     strip: {
         none: true,
@@ -535,7 +529,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_hfr_60.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_cpp_video_4k.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -551,8 +545,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_hfr_60_3a",
+    name: "libchromatix_mot_imx362_default_preview_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -560,7 +555,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_hfr_60_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_default_preview_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -576,8 +571,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_postproc",
+    name: "libchromatix_mot_imx362_default_video",
     owner: "motorola",
     strip: {
         none: true,
@@ -585,7 +581,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_postproc.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_default_video.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -601,8 +597,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_preview",
+    name: "libchromatix_mot_imx362_default_video_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -610,7 +607,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_preview.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_default_video_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -626,8 +623,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_snapshot",
+    name: "libchromatix_mot_imx362_fullsize_preview_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -635,7 +633,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_snapshot.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_fullsize_preview_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -651,8 +649,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_zsl_preview_3a",
+    name: "libchromatix_mot_imx362_fullsize_video_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -660,7 +659,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_zsl_preview_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_fullsize_video_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -676,8 +675,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_bear_zsl_video_3a",
+    name: "libchromatix_mot_imx362_hfr_120",
     owner: "motorola",
     strip: {
         none: true,
@@ -685,7 +685,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_bear_zsl_video_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_hfr_120.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -701,8 +701,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_common",
+    name: "libchromatix_mot_imx362_hfr_120_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -710,7 +711,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_common.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_hfr_120_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -726,8 +727,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_cpp_hfr_120",
+    name: "libchromatix_mot_imx362_hfr_240",
     owner: "motorola",
     strip: {
         none: true,
@@ -735,7 +737,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_cpp_hfr_120.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_hfr_240.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -751,8 +753,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_cpp_liveshot",
+    name: "libchromatix_mot_imx362_hfr_240_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -760,7 +763,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_cpp_liveshot.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_hfr_240_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -776,8 +779,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_cpp_preview",
+    name: "libchromatix_mot_imx362_hfr_60",
     owner: "motorola",
     strip: {
         none: true,
@@ -785,7 +789,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_cpp_preview.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_hfr_60.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -801,8 +805,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_cpp_snapshot",
+    name: "libchromatix_mot_imx362_hfr_60_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -810,7 +815,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_cpp_snapshot.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_hfr_60_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -826,8 +831,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_cpp_snapshot_custom",
+    name: "libchromatix_mot_imx362_ihdr_video",
     owner: "motorola",
     strip: {
         none: true,
@@ -835,7 +841,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_cpp_snapshot_custom.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_ihdr_video.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -851,8 +857,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_cpp_snapshot_downscale",
+    name: "libchromatix_mot_imx362_ihdr_video_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -860,7 +867,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_cpp_snapshot_downscale.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_ihdr_video_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -876,8 +883,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_cpp_video",
+    name: "libchromatix_mot_imx362_ihdr_video_4k",
     owner: "motorola",
     strip: {
         none: true,
@@ -885,7 +893,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_cpp_video.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_ihdr_video_4k.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -901,8 +909,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_default_preview_3a",
+    name: "libchromatix_mot_imx362_postproc",
     owner: "motorola",
     strip: {
         none: true,
@@ -910,7 +919,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_default_preview_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_postproc.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -926,8 +935,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_default_video_3a",
+    name: "libchromatix_mot_imx362_preview",
     owner: "motorola",
     strip: {
         none: true,
@@ -935,7 +945,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_default_video_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_preview.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -951,8 +961,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_hfr_120",
+    name: "libchromatix_mot_imx362_snapshot",
     owner: "motorola",
     strip: {
         none: true,
@@ -960,7 +971,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_hfr_120.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_snapshot.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -976,8 +987,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_hfr_120_3a",
+    name: "libchromatix_mot_imx362_video_4k",
     owner: "motorola",
     strip: {
         none: true,
@@ -985,7 +997,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_hfr_120_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_imx362_video_4k.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1001,8 +1013,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_postproc",
+    name: "libchromatix_mot_ov5695_common",
     owner: "motorola",
     strip: {
         none: true,
@@ -1010,7 +1023,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_postproc.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_common.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1026,8 +1039,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_preview",
+    name: "libchromatix_mot_ov5695_cpp_hfr_120",
     owner: "motorola",
     strip: {
         none: true,
@@ -1035,7 +1049,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_preview.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_cpp_hfr_120.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1051,8 +1065,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_snapshot",
+    name: "libchromatix_mot_ov5695_cpp_liveshot",
     owner: "motorola",
     strip: {
         none: true,
@@ -1060,7 +1075,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_snapshot.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_cpp_liveshot.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1076,8 +1091,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_zsl_preview_3a",
+    name: "libchromatix_mot_ov5695_cpp_snapshot",
     owner: "motorola",
     strip: {
         none: true,
@@ -1085,7 +1101,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_zsl_preview_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_cpp_snapshot.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1101,8 +1117,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_mot_s5k3l8_mono_zsl_video_3a",
+    name: "libchromatix_mot_ov5695_cpp_video",
     owner: "motorola",
     strip: {
         none: true,
@@ -1110,7 +1127,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_mot_s5k3l8_mono_zsl_video_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_cpp_video.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1126,8 +1143,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_common",
+    name: "libchromatix_mot_ov5695_default_video",
     owner: "motorola",
     strip: {
         none: true,
@@ -1135,7 +1153,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_common.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_default_video.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1151,8 +1169,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_cpp_hfr_120",
+    name: "libchromatix_mot_ov5695_default_video_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -1160,7 +1179,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_cpp_hfr_120.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_default_video_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1176,8 +1195,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_cpp_liveshot",
+    name: "libchromatix_mot_ov5695_hfr_120",
     owner: "motorola",
     strip: {
         none: true,
@@ -1185,7 +1205,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_cpp_liveshot.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_hfr_120.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1201,8 +1221,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_cpp_preview",
+    name: "libchromatix_mot_ov5695_hfr_120_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -1210,7 +1231,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_cpp_preview.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_hfr_120_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1226,8 +1247,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_cpp_snapshot",
+    name: "libchromatix_mot_ov5695_ofilm_common",
     owner: "motorola",
     strip: {
         none: true,
@@ -1235,7 +1257,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_cpp_snapshot.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_common.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1251,8 +1273,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_cpp_snapshot_custom",
+    name: "libchromatix_mot_ov5695_ofilm_cpp_hfr_120",
     owner: "motorola",
     strip: {
         none: true,
@@ -1260,7 +1283,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_cpp_snapshot_custom.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_cpp_hfr_120.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1276,8 +1299,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_cpp_video_full",
+    name: "libchromatix_mot_ov5695_ofilm_cpp_liveshot",
     owner: "motorola",
     strip: {
         none: true,
@@ -1285,7 +1309,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_cpp_video_full.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_cpp_liveshot.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1301,8 +1325,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_hfr_120",
+    name: "libchromatix_mot_ov5695_ofilm_cpp_snapshot",
     owner: "motorola",
     strip: {
         none: true,
@@ -1310,7 +1335,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_hfr_120.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_cpp_snapshot.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1326,8 +1351,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_hfr_120_3a",
+    name: "libchromatix_mot_ov5695_ofilm_cpp_video",
     owner: "motorola",
     strip: {
         none: true,
@@ -1335,7 +1361,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_hfr_120_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_cpp_video.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1351,8 +1377,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_postproc",
+    name: "libchromatix_mot_ov5695_ofilm_default_video",
     owner: "motorola",
     strip: {
         none: true,
@@ -1360,7 +1387,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_postproc.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_default_video.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1376,8 +1403,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_snapshot",
+    name: "libchromatix_mot_ov5695_ofilm_default_video_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -1385,7 +1413,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_snapshot.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_default_video_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1401,8 +1429,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_video_full",
+    name: "libchromatix_mot_ov5695_ofilm_hfr_120",
     owner: "motorola",
     strip: {
         none: true,
@@ -1410,7 +1439,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_video_full.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_hfr_120.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1426,8 +1455,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_zsl_preview_3a",
+    name: "libchromatix_mot_ov5695_ofilm_hfr_120_3a",
     owner: "motorola",
     strip: {
         none: true,
@@ -1435,7 +1465,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_zsl_preview_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_hfr_120_3a.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1451,8 +1481,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libchromatix_s5k4h8_zsl_video_3a",
+    name: "libchromatix_mot_ov5695_ofilm_postproc",
     owner: "motorola",
     strip: {
         none: true,
@@ -1460,7 +1491,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libchromatix_s5k4h8_zsl_video_3a.so",
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_postproc.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -1476,6 +1507,1801 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_ov5695_ofilm_snapshot",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_snapshot.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_ov5695_ofilm_snapshot_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_ofilm_snapshot_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_ov5695_postproc",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_postproc.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_ov5695_snapshot",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_snapshot.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_ov5695_snapshot_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_ov5695_snapshot_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_1080p_preview_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_1080p_preview_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_1080p_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_1080p_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_4k_ihdr_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_4k_ihdr_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_4k_preview_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_4k_preview_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_4k_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_4k_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_common",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_common.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_cpp_hfr_120",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_cpp_hfr_120.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_cpp_hfr_240",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_cpp_hfr_240.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_cpp_hfr_60",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_cpp_hfr_60.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_cpp_liveshot",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_cpp_liveshot.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_cpp_preview",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_cpp_preview.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_cpp_snapshot",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_cpp_snapshot.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_cpp_video",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_cpp_video.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_cpp_video_4k",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_cpp_video_4k.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_default_preview_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_default_preview_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_default_video",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_default_video.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_default_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_default_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_fullsize_preview_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_fullsize_preview_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_fullsize_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_fullsize_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_hfr_120",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_hfr_120.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_hfr_120_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_hfr_120_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_hfr_240",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_hfr_240.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_hfr_240_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_hfr_240_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_hfr_60",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_hfr_60.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_hfr_60_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_hfr_60_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_ihdr_video",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_ihdr_video.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_ihdr_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_ihdr_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_ihdr_video_4k",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_ihdr_video_4k.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_postproc",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_postproc.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_preview",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_preview.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_snapshot",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_snapshot.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7_video_4k",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7_video_4k.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_1080p_preview_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_1080p_preview_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_1080p_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_1080p_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_4k_ihdr_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_4k_ihdr_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_4k_preview_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_4k_preview_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_4k_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_4k_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_common",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_common.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_cpp_hfr_120",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_cpp_hfr_120.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_cpp_hfr_240",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_cpp_hfr_240.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_cpp_hfr_60",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_cpp_hfr_60.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_cpp_liveshot",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_cpp_liveshot.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_cpp_preview",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_cpp_preview.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_cpp_snapshot",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_cpp_snapshot.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_cpp_video",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_cpp_video.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_cpp_video_4k",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_cpp_video_4k.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_default_preview_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_default_preview_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_default_video",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_default_video.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_default_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_default_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_fullsize_preview_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_fullsize_preview_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_fullsize_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_fullsize_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_hfr_120",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_hfr_120.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_hfr_120_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_hfr_120_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_hfr_240",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_hfr_240.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_hfr_240_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_hfr_240_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_hfr_60",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_hfr_60.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_hfr_60_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_hfr_60_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_ihdr_video",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_ihdr_video.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_ihdr_video_3a",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_ihdr_video_3a.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_ihdr_video_4k",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_ihdr_video_4k.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_postproc",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_postproc.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_preview",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_preview.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_snapshot",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_snapshot.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libchromatix_mot_s5k2l7sa_video_4k",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libchromatix_mot_s5k2l7sa_video_4k.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libflash_aw3641",
     owner: "motorola",
@@ -1501,6 +3327,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libflash_pmic",
     owner: "motorola",
@@ -1526,6 +3353,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libgralloc1",
     owner: "motorola",
@@ -1551,11 +3379,12 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    check_elf_files: false,
     compile_multilib: "32",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libjpegdhw",
     owner: "motorola",
@@ -1581,6 +3410,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libjpegdmahw",
     owner: "motorola",
@@ -1606,6 +3436,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libjpegehw",
     owner: "motorola",
@@ -1631,6 +3462,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libllvd_smore",
     owner: "motorola",
@@ -1657,6 +3489,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_c2d_module",
     owner: "motorola",
@@ -1685,6 +3518,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_cpp_module",
     owner: "motorola",
@@ -1713,6 +3547,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_dcrf",
     owner: "motorola",
@@ -1738,6 +3573,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_frame_algorithm",
     owner: "motorola",
@@ -1763,6 +3599,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_iface_modules",
     owner: "motorola",
@@ -1791,6 +3628,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_imglib_modules",
     owner: "motorola",
@@ -1820,6 +3658,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_is",
     owner: "motorola",
@@ -1845,6 +3684,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_isp_modules",
     owner: "motorola",
@@ -1872,6 +3712,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_mct",
     owner: "motorola",
@@ -1899,6 +3740,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_mct_shimlayer",
     owner: "motorola",
@@ -1932,6 +3774,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_pp_buf_mgr",
     owner: "motorola",
@@ -1959,6 +3802,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_pproc_modules",
     owner: "motorola",
@@ -1992,6 +3836,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_q3a_core",
     owner: "motorola",
@@ -2022,6 +3867,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_sensor_modules",
     owner: "motorola",
@@ -2055,6 +3901,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_stats_algorithm",
     owner: "motorola",
@@ -2080,6 +3927,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera2_stats_modules",
     owner: "motorola",
@@ -2117,6 +3965,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_cac3_lib",
     owner: "motorola",
@@ -2143,6 +3992,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_chromaflash_lib",
     owner: "motorola",
@@ -2169,6 +4019,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_dbg",
     owner: "motorola",
@@ -2194,6 +4045,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_dcrf_lib",
     owner: "motorola",
@@ -2222,6 +4074,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_dummyalgo",
     owner: "motorola",
@@ -2250,6 +4103,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_eebinparse",
     owner: "motorola",
@@ -2275,6 +4129,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_eeprom_util",
     owner: "motorola",
@@ -2300,6 +4155,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_eztune_module",
     owner: "motorola",
@@ -2328,6 +4184,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_facedetection_lib",
     owner: "motorola",
@@ -2354,8 +4211,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libmmcamera_gt24c64_bear_eeprom",
+    name: "libmmcamera_faceproc",
     owner: "motorola",
     strip: {
         none: true,
@@ -2363,51 +4221,22 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libmmcamera_gt24c64_bear_eeprom.so",
+                "proprietary/vendor/lib/libmmcamera_faceproc.so",
             ],
             shared_libs: [
-                "liblog",
-                "libcutils",
-                "libmmcamera_eeprom_util",
-                "libmotocalibration",
                 "libc++",
+                "libdl",
                 "libc",
                 "libm",
-                "libdl",
             ],
         },
     },
     compile_multilib: "32",
+    check_elf_files: false,
     prefer: true,
     soc_specific: true,
 }
-cc_prebuilt_library_shared {
-    name: "libmmcamera_gt24c64_mono_eeprom",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/lib/libmmcamera_gt24c64_mono_eeprom.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libmmcamera_eeprom_util",
-                "libmotocalibration",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_hdr_gb_lib",
     owner: "motorola",
@@ -2434,6 +4263,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_imglib",
     owner: "motorola",
@@ -2462,6 +4292,35 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "libmmcamera_imx362_eeprom",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libmmcamera_imx362_eeprom.so",
+            ],
+            shared_libs: [
+                "libmmcamera_eeprom_util",
+                "libcutils",
+                "liblog",
+                "libmotocalibration",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_abf40",
     owner: "motorola",
@@ -2490,6 +4349,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_bcc40",
     owner: "motorola",
@@ -2518,6 +4378,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_be_stats44",
     owner: "motorola",
@@ -2546,6 +4407,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_bf_stats47",
     owner: "motorola",
@@ -2574,6 +4436,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_bg_stats44",
     owner: "motorola",
@@ -2602,6 +4465,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_bhist_stats44",
     owner: "motorola",
@@ -2630,6 +4494,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_bpc40",
     owner: "motorola",
@@ -2658,6 +4523,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_chroma_enhan40",
     owner: "motorola",
@@ -2686,6 +4552,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_chroma_suppress40",
     owner: "motorola",
@@ -2714,6 +4581,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_clamp_encoder40",
     owner: "motorola",
@@ -2742,6 +4610,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_clamp_video40",
     owner: "motorola",
@@ -2770,6 +4639,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_clamp_viewfinder40",
     owner: "motorola",
@@ -2798,6 +4668,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_color_correct40",
     owner: "motorola",
@@ -2826,6 +4697,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_color_xform_encoder40",
     owner: "motorola",
@@ -2854,6 +4726,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_color_xform_viewfinder40",
     owner: "motorola",
@@ -2882,6 +4755,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_cs_stats44",
     owner: "motorola",
@@ -2910,6 +4784,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_demosaic40",
     owner: "motorola",
@@ -2938,6 +4813,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_demux40",
     owner: "motorola",
@@ -2966,6 +4842,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_fovcrop_encoder40",
     owner: "motorola",
@@ -2994,6 +4871,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_fovcrop_viewfinder40",
     owner: "motorola",
@@ -3022,6 +4900,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_gamma40",
     owner: "motorola",
@@ -3050,6 +4929,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_ihist_stats44",
     owner: "motorola",
@@ -3078,6 +4958,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_linearization40",
     owner: "motorola",
@@ -3106,6 +4987,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_ltm44",
     owner: "motorola",
@@ -3134,6 +5016,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_luma_adaptation40",
     owner: "motorola",
@@ -3162,6 +5045,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_mce40",
     owner: "motorola",
@@ -3190,6 +5074,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_mesh_rolloff40",
     owner: "motorola",
@@ -3218,6 +5103,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_rs_stats44",
     owner: "motorola",
@@ -3246,6 +5132,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_scaler_encoder44",
     owner: "motorola",
@@ -3274,6 +5161,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_scaler_viewfinder44",
     owner: "motorola",
@@ -3302,6 +5190,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_sce40",
     owner: "motorola",
@@ -3330,6 +5219,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_sub_module",
     owner: "motorola",
@@ -3357,6 +5247,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_template",
     owner: "motorola",
@@ -3384,6 +5275,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_isp_wb40",
     owner: "motorola",
@@ -3412,6 +5304,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_l4h8f20_eeprom",
     owner: "motorola",
@@ -3439,6 +5332,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_llvd",
     owner: "motorola",
@@ -3465,8 +5359,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libmmcamera_mot_s5k3l8_bear",
+    name: "libmmcamera_mot_imx362",
     owner: "motorola",
     strip: {
         none: true,
@@ -3474,7 +5369,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libmmcamera_mot_s5k3l8_bear.so",
+                "proprietary/vendor/lib/libmmcamera_mot_imx362.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -3491,8 +5386,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libmmcamera_mot_s5k3l8_mono",
+    name: "libmmcamera_mot_imx362_pdaf",
     owner: "motorola",
     strip: {
         none: true,
@@ -3500,7 +5396,33 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libmmcamera_mot_s5k3l8_mono.so",
+                "proprietary/vendor/lib/libmmcamera_mot_imx362_pdaf.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmmcamera_mot_ov5695",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libmmcamera_mot_ov5695.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -3517,6 +5439,87 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "libmmcamera_mot_s5k2l7",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libmmcamera_mot_s5k2l7.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libmmcamera_dbg",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmmcamera_mot_s5k2l7_pdaf",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libmmcamera_mot_s5k2l7_pdaf.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libmmcamera_mot_s5k2l7sa",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libmmcamera_mot_s5k2l7sa.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libmmcamera_dbg",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_optizoom_lib",
     owner: "motorola",
@@ -3543,6 +5546,35 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
+cc_prebuilt_library_shared {
+    name: "libmmcamera_ov5695_eeprom",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/lib/libmmcamera_ov5695_eeprom.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libmmcamera_eeprom_util",
+                "libmotocalibration",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    prefer: true,
+    soc_specific: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_paaf_lib",
     owner: "motorola",
@@ -3570,6 +5602,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_pdaf",
     owner: "motorola",
@@ -3597,6 +5630,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_pdafcamif",
     owner: "motorola",
@@ -3624,6 +5658,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_ppbase_module",
     owner: "motorola",
@@ -3651,6 +5686,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_ppeiscore",
     owner: "motorola",
@@ -3686,6 +5722,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_quadracfa",
     owner: "motorola",
@@ -3712,8 +5749,9 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
-    name: "libmmcamera_s5k4h8",
+    name: "libmmcamera_s5k2l7_eeprom",
     owner: "motorola",
     strip: {
         none: true,
@@ -3721,12 +5759,13 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libmmcamera_s5k4h8.so",
+                "proprietary/vendor/lib/libmmcamera_s5k2l7_eeprom.so",
             ],
             shared_libs: [
+                "libmmcamera_eeprom_util",
                 "libcutils",
-                "libmmcamera_dbg",
                 "liblog",
+                "libmotocalibration",
                 "libc++",
                 "libc",
                 "libm",
@@ -3738,6 +5777,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_stillmore_lib",
     owner: "motorola",
@@ -3764,6 +5804,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_sw2d_lib",
     owner: "motorola",
@@ -3792,6 +5833,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_thread_services",
     owner: "motorola",
@@ -3818,6 +5860,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_tintless_algo",
     owner: "motorola",
@@ -3843,6 +5886,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_tintless_bg_pca_algo",
     owner: "motorola",
@@ -3869,6 +5913,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_trueportrait_lib",
     owner: "motorola",
@@ -3895,6 +5940,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_ubifocus_lib",
     owner: "motorola",
@@ -3921,6 +5967,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmcamera_vstab_module",
     owner: "motorola",
@@ -3955,6 +6002,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmjpeg",
     owner: "motorola",
@@ -3982,6 +6030,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmqjpeg_codec",
     owner: "motorola",
@@ -4011,6 +6060,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmmqjpegdma",
     owner: "motorola",
@@ -4036,6 +6086,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmot_afd",
     owner: "motorola",
@@ -4062,6 +6113,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmot_gpu_mapper",
     owner: "motorola",
@@ -4098,6 +6150,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmot_lux_standardization",
     owner: "motorola",
@@ -4123,6 +6176,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmotimager_utils",
     owner: "motorola",
@@ -4148,6 +6202,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libmotocalibration",
     owner: "motorola",
@@ -4174,6 +6229,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "liboptizoom",
     owner: "motorola",
@@ -4199,6 +6255,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libqomx_jpegdec",
     owner: "motorola",
@@ -4226,6 +6283,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libqomx_jpegenc",
     owner: "motorola",
@@ -4253,6 +6311,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libqomx_jpegenc_pipe",
     owner: "motorola",
@@ -4281,6 +6340,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libremosaic_daemon",
     owner: "motorola",
@@ -4306,6 +6366,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libseemore",
     owner: "motorola",
@@ -4331,6 +6392,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libtrueportrait",
     owner: "motorola",
@@ -4356,6 +6418,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libubifocus",
     owner: "motorola",
@@ -4381,6 +6444,7 @@ cc_prebuilt_library_shared {
     prefer: true,
     soc_specific: true,
 }
+
 cc_prebuilt_library_shared {
     name: "libvideoutils",
     owner: "motorola",
@@ -4402,169 +6466,6 @@ cc_prebuilt_library_shared {
         },
     },
     compile_multilib: "32",
-    prefer: true,
-    soc_specific: true,
-}
-cc_prebuilt_library_shared {
-    name: "libdtvhal",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/product/lib64/libdtvhal.so",
-            ],
-            shared_libs: [
-                "liblog",
-                "libc++",
-                "libdl",
-                "libc",
-                "libm",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    product_specific: true,
-}
-cc_prebuilt_library_shared {
-    name: "libdtvtuner",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/product/lib64/libdtvtuner.so",
-            ],
-            shared_libs: [
-                "libdtvhal",
-                "libc++",
-                "libdl",
-                "libc",
-                "libm",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    product_specific: true,
-}
-android_app_import {
-    name: "DTVPlayer",
-    owner: "motorola",
-    apk: "proprietary/product/app/DTVPlayer/DTVPlayer.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    product_specific: true,
-}
-android_app_import {
-    name: "DTVService",
-    owner: "motorola",
-    apk: "proprietary/product/app/DTVService/DTVService.apk",
-    certificate: "platform",
-    dex_preopt: {
-        enabled: false,
-    },
-    product_specific: true,
-}
-cc_prebuilt_binary {
-    name: "android.hardware.biometrics.fingerprint@2.1-fpcservice",
-    owner: "motorola",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-fpcservice",
-            ],
-            shared_libs: [
-                "liblog",
-                "libhidlbase-v32",
-                "libhidltransport",
-                "libutils",
-                "android.hardware.biometrics.fingerprint@2.1",
-                "com.fingerprints.extension@1.0_vendor",
-                "libQSEEComAPI",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-cc_prebuilt_binary {
-    name: "mm-qcamera-daemon",
-    owner: "motorola",
-    target: {
-        android_arm: {
-            srcs: [
-                "proprietary/vendor/bin/mm-qcamera-daemon",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libmmcamera2_mct",
-                "libmmcamera2_stats_modules",
-                "libmmcamera2_iface_modules",
-                "libmmcamera2_isp_modules",
-                "libmmcamera2_sensor_modules",
-                "libmmcamera2_pproc_modules",
-                "libmmcamera2_imglib_modules",
-                "libmmcamera_dbg",
-                "libmmcamera_thread_services",
-                "libbinder",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "32",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "rmt_storage",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/rmt_storage",
-            ],
-            shared_libs: [
-                "libqmi_csi",
-                "libqmi_common_so",
-                "libcutils",
-                "liblog",
-                "libmdmdetect",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
     prefer: true,
     soc_specific: true,
 }
@@ -4625,27 +6526,71 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-cc_prebuilt_library_shared {
-    name: "libmmcamera_faceproc",
+cc_prebuilt_binary {
+    name: "android.hardware.biometrics.fingerprint@2.1-fpcservice",
     owner: "motorola",
-    strip: {
-        none: true,
-    },
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libmmcamera_faceproc.so",
+                "proprietary/vendor/bin/hw/android.hardware.biometrics.fingerprint@2.1-fpcservice",
             ],
             shared_libs: [
+                "liblog",
+                "libhidlbase-v32",
+                "libhidltransport",
+                "libutils",
+                "android.hardware.biometrics.fingerprint@2.1",
+                "com.fingerprints.extension@1.0_vendor",
+                "libQSEEComAPI",
                 "libc++",
-                "libdl",
                 "libc",
                 "libm",
+                "libdl",
             ],
         },
     },
     compile_multilib: "32",
-    check_elf_files: false,
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    overrides: ["android.hardware.biometrics.fingerprint@2.1-service"],
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "mm-qcamera-daemon",
+    owner: "motorola",
+    target: {
+        android_arm: {
+            srcs: [
+                "proprietary/vendor/bin/mm-qcamera-daemon",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libmmcamera2_mct",
+                "libmmcamera2_stats_modules",
+                "libmmcamera2_iface_modules",
+                "libmmcamera2_isp_modules",
+                "libmmcamera2_sensor_modules",
+                "libmmcamera2_pproc_modules",
+                "libmmcamera2_imglib_modules",
+                "libmmcamera_dbg",
+                "libmmcamera_thread_services",
+                "libbinder",
+                "libutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "32",
+    strip: {
+        none: true,
+    },
     prefer: true,
     soc_specific: true,
 }
@@ -4664,6 +6609,35 @@ cc_prebuilt_binary {
                 "liblog",
                 "libQSEEComAPI",
                 "libdrmfs",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "rmt_storage",
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/rmt_storage",
+            ],
+            shared_libs: [
+                "libqmi_csi",
+                "libqmi_common_so",
+                "libcutils",
+                "liblog",
+                "libmdmdetect",
                 "libc++",
                 "libc",
                 "libm",

@@ -24,36 +24,27 @@ PRODUCT_PACKAGES += \
     lib_motsensorlistener \
     libactuator_mot_ak7371 \
     libchromaflash \
-    libchromatix_mot_imx362_1080p_preview_3a \
-    libchromatix_mot_imx362_1080p_video_3a \
     libchromatix_mot_imx362_4k_ihdr_video_3a \
-    libchromatix_mot_imx362_4k_preview_3a \
     libchromatix_mot_imx362_4k_video_3a \
     libchromatix_mot_imx362_common \
     libchromatix_mot_imx362_cpp_hfr_120 \
-    libchromatix_mot_imx362_cpp_hfr_240 \
     libchromatix_mot_imx362_cpp_hfr_60 \
     libchromatix_mot_imx362_cpp_liveshot \
     libchromatix_mot_imx362_cpp_preview \
     libchromatix_mot_imx362_cpp_snapshot \
     libchromatix_mot_imx362_cpp_video \
     libchromatix_mot_imx362_cpp_video_4k \
-    libchromatix_mot_imx362_default_preview_3a \
     libchromatix_mot_imx362_default_video \
-    libchromatix_mot_imx362_default_video_3a \
     libchromatix_mot_imx362_fullsize_preview_3a \
     libchromatix_mot_imx362_fullsize_video_3a \
     libchromatix_mot_imx362_hfr_120 \
     libchromatix_mot_imx362_hfr_120_3a \
-    libchromatix_mot_imx362_hfr_240 \
-    libchromatix_mot_imx362_hfr_240_3a \
     libchromatix_mot_imx362_hfr_60 \
     libchromatix_mot_imx362_hfr_60_3a \
     libchromatix_mot_imx362_ihdr_video \
     libchromatix_mot_imx362_ihdr_video_3a \
     libchromatix_mot_imx362_ihdr_video_4k \
     libchromatix_mot_imx362_postproc \
-    libchromatix_mot_imx362_preview \
     libchromatix_mot_imx362_snapshot \
     libchromatix_mot_imx362_video_4k \
     libchromatix_mot_ov5695_common \
@@ -65,83 +56,53 @@ PRODUCT_PACKAGES += \
     libchromatix_mot_ov5695_default_video_3a \
     libchromatix_mot_ov5695_hfr_120 \
     libchromatix_mot_ov5695_hfr_120_3a \
-    libchromatix_mot_ov5695_ofilm_common \
-    libchromatix_mot_ov5695_ofilm_cpp_hfr_120 \
-    libchromatix_mot_ov5695_ofilm_cpp_liveshot \
-    libchromatix_mot_ov5695_ofilm_cpp_snapshot \
-    libchromatix_mot_ov5695_ofilm_cpp_video \
-    libchromatix_mot_ov5695_ofilm_default_video \
-    libchromatix_mot_ov5695_ofilm_default_video_3a \
-    libchromatix_mot_ov5695_ofilm_hfr_120 \
-    libchromatix_mot_ov5695_ofilm_hfr_120_3a \
-    libchromatix_mot_ov5695_ofilm_postproc \
-    libchromatix_mot_ov5695_ofilm_snapshot \
-    libchromatix_mot_ov5695_ofilm_snapshot_3a \
     libchromatix_mot_ov5695_postproc \
     libchromatix_mot_ov5695_snapshot \
     libchromatix_mot_ov5695_snapshot_3a \
-    libchromatix_mot_s5k2l7_1080p_preview_3a \
-    libchromatix_mot_s5k2l7_1080p_video_3a \
     libchromatix_mot_s5k2l7_4k_ihdr_video_3a \
-    libchromatix_mot_s5k2l7_4k_preview_3a \
     libchromatix_mot_s5k2l7_4k_video_3a \
     libchromatix_mot_s5k2l7_common \
     libchromatix_mot_s5k2l7_cpp_hfr_120 \
-    libchromatix_mot_s5k2l7_cpp_hfr_240 \
     libchromatix_mot_s5k2l7_cpp_hfr_60 \
     libchromatix_mot_s5k2l7_cpp_liveshot \
     libchromatix_mot_s5k2l7_cpp_preview \
     libchromatix_mot_s5k2l7_cpp_snapshot \
     libchromatix_mot_s5k2l7_cpp_video \
     libchromatix_mot_s5k2l7_cpp_video_4k \
-    libchromatix_mot_s5k2l7_default_preview_3a \
     libchromatix_mot_s5k2l7_default_video \
-    libchromatix_mot_s5k2l7_default_video_3a \
     libchromatix_mot_s5k2l7_fullsize_preview_3a \
     libchromatix_mot_s5k2l7_fullsize_video_3a \
     libchromatix_mot_s5k2l7_hfr_120 \
     libchromatix_mot_s5k2l7_hfr_120_3a \
-    libchromatix_mot_s5k2l7_hfr_240 \
-    libchromatix_mot_s5k2l7_hfr_240_3a \
     libchromatix_mot_s5k2l7_hfr_60 \
     libchromatix_mot_s5k2l7_hfr_60_3a \
     libchromatix_mot_s5k2l7_ihdr_video \
     libchromatix_mot_s5k2l7_ihdr_video_3a \
     libchromatix_mot_s5k2l7_ihdr_video_4k \
     libchromatix_mot_s5k2l7_postproc \
-    libchromatix_mot_s5k2l7_preview \
     libchromatix_mot_s5k2l7_snapshot \
     libchromatix_mot_s5k2l7_video_4k \
-    libchromatix_mot_s5k2l7sa_1080p_preview_3a \
-    libchromatix_mot_s5k2l7sa_1080p_video_3a \
     libchromatix_mot_s5k2l7sa_4k_ihdr_video_3a \
-    libchromatix_mot_s5k2l7sa_4k_preview_3a \
     libchromatix_mot_s5k2l7sa_4k_video_3a \
     libchromatix_mot_s5k2l7sa_common \
     libchromatix_mot_s5k2l7sa_cpp_hfr_120 \
-    libchromatix_mot_s5k2l7sa_cpp_hfr_240 \
     libchromatix_mot_s5k2l7sa_cpp_hfr_60 \
     libchromatix_mot_s5k2l7sa_cpp_liveshot \
     libchromatix_mot_s5k2l7sa_cpp_preview \
     libchromatix_mot_s5k2l7sa_cpp_snapshot \
     libchromatix_mot_s5k2l7sa_cpp_video \
     libchromatix_mot_s5k2l7sa_cpp_video_4k \
-    libchromatix_mot_s5k2l7sa_default_preview_3a \
     libchromatix_mot_s5k2l7sa_default_video \
-    libchromatix_mot_s5k2l7sa_default_video_3a \
     libchromatix_mot_s5k2l7sa_fullsize_preview_3a \
     libchromatix_mot_s5k2l7sa_fullsize_video_3a \
     libchromatix_mot_s5k2l7sa_hfr_120 \
     libchromatix_mot_s5k2l7sa_hfr_120_3a \
-    libchromatix_mot_s5k2l7sa_hfr_240 \
-    libchromatix_mot_s5k2l7sa_hfr_240_3a \
     libchromatix_mot_s5k2l7sa_hfr_60 \
     libchromatix_mot_s5k2l7sa_hfr_60_3a \
     libchromatix_mot_s5k2l7sa_ihdr_video \
     libchromatix_mot_s5k2l7sa_ihdr_video_3a \
     libchromatix_mot_s5k2l7sa_ihdr_video_4k \
     libchromatix_mot_s5k2l7sa_postproc \
-    libchromatix_mot_s5k2l7sa_preview \
     libchromatix_mot_s5k2l7sa_snapshot \
     libchromatix_mot_s5k2l7sa_video_4k \
     libflash_aw3641 \

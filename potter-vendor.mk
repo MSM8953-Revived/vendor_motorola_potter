@@ -149,7 +149,6 @@ PRODUCT_PACKAGES += \
     libmmcamera_dbg \
     libmmcamera_dcrf_lib \
     libmmcamera_dummyalgo \
-    libmmcamera_eebinparse \
     libmmcamera_eeprom_util \
     libmmcamera_eztune_module \
     libmmcamera_facedetection_lib \
@@ -189,9 +188,7 @@ PRODUCT_PACKAGES += \
     libmmcamera_isp_scaler_viewfinder44 \
     libmmcamera_isp_sce40 \
     libmmcamera_isp_sub_module \
-    libmmcamera_isp_template \
     libmmcamera_isp_wb40 \
-    libmmcamera_l4h8f20_eeprom \
     libmmcamera_llvd \
     libmmcamera_mot_imx362 \
     libmmcamera_mot_imx362_pdaf \
@@ -209,7 +206,6 @@ PRODUCT_PACKAGES += \
     libmmcamera_quadracfa \
     libmmcamera_s5k2l7_eeprom \
     libmmcamera_stillmore_lib \
-    libmmcamera_sw2d_lib \
     libmmcamera_thread_services \
     libmmcamera_tintless_algo \
     libmmcamera_tintless_bg_pca_algo \
@@ -231,7 +227,6 @@ PRODUCT_PACKAGES += \
     libseemore \
     libtrueportrait \
     libubifocus \
-    libvideoutils \
     gatekeeper.msm8953 \
     keystore.msm8953 \
     android.hardware.biometrics.fingerprint@2.1-fpcservice \

@@ -61,6 +61,18 @@ PRODUCT_PACKAGES += \
     libchromatix_mot_ov5695_default_video_3a \
     libchromatix_mot_ov5695_hfr_120 \
     libchromatix_mot_ov5695_hfr_120_3a \
+    libchromatix_mot_ov5695_ofilm_common \
+    libchromatix_mot_ov5695_ofilm_cpp_hfr_120 \
+    libchromatix_mot_ov5695_ofilm_cpp_liveshot \
+    libchromatix_mot_ov5695_ofilm_cpp_snapshot \
+    libchromatix_mot_ov5695_ofilm_cpp_video \
+    libchromatix_mot_ov5695_ofilm_default_video \
+    libchromatix_mot_ov5695_ofilm_default_video_3a \
+    libchromatix_mot_ov5695_ofilm_hfr_120 \
+    libchromatix_mot_ov5695_ofilm_hfr_120_3a \
+    libchromatix_mot_ov5695_ofilm_postproc \
+    libchromatix_mot_ov5695_ofilm_snapshot \
+    libchromatix_mot_ov5695_ofilm_snapshot_3a \
     libchromatix_mot_ov5695_postproc \
     libchromatix_mot_ov5695_snapshot \
     libchromatix_mot_ov5695_snapshot_3a \

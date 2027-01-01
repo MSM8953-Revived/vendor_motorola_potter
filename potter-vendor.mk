@@ -20,9 +20,13 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     com.fingerprints.extension@1.0_vendor \
+    libSonyDefocus \
+    libSonyDualPDLibrary \
+    libSonyDualPDParam \
     lib_mot_app6_metadata \
     lib_mot_led_calibration \
     lib_motsensorlistener \
+    lib_mottof \
     libactuator_mot_ak7371 \
     libchromaflash \
     libchromatix_mot_imx362_4k_ihdr_video_3a \
@@ -106,7 +110,6 @@ PRODUCT_PACKAGES += \
     libchromatix_mot_s5k2l7sa_postproc \
     libchromatix_mot_s5k2l7sa_snapshot \
     libchromatix_mot_s5k2l7sa_video_4k \
-    libflash_aw3641 \
     libflash_pmic \
     libgralloc1 \
     libjpegdhw \
@@ -207,7 +210,6 @@ PRODUCT_PACKAGES += \
     libmot_afd \
     libmot_gpu_mapper \
     libmot_lux_standardization \
-    libmotimager_utils \
     libmotocalibration \
     liboptizoom \
     libqomx_jpegdec \
